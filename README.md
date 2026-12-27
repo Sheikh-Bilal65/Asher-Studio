@@ -1,84 +1,79 @@
-# Asher Studio — Content Creator Growth, Automation & Cross-Platform Publishing Suite
+# Asher Studio — Creator Growth, Private Engagement & Auto Cross-Posting Suite
 
-> **Ready-to-Run Desktop App (`AsherStudio.exe`):** Download the compiled Windows archive from **[GitHub Releases](https://github.com/Sheikh-Bilal65/Asher-Studio/releases/latest)** — extract it and double-click `AsherStudio.exe`. No Python, Node.js, or command-line setup required.
-
----
-
-## Why Content Creators Use Asher Studio
-
-Asher Studio is an all-in-one desktop growth and publishing workstation engineered to help **Instagram creators, editors, and agencies** maximize **organic reach, early post engagement velocity, and cross-platform output** from one clean dashboard:
-
-- **Algorithm-Friendly Human Behavior & Session Pacing:** Built around natural-looking view/dwell durations for Reels and Posts, randomized stagger delays between accounts, isolated per-account Chromium browser fingerprints, warm-up activity, and cooldown guardrails — helping your posts gain steady early engagement signals without clumsy robotic spikes.
-- **Engagement & AI Story Comment Engine:** Run `ALL_IN_ONE`, `LIKE`, `COMMENT`, `SAVE_AND_REPOST`, `VIEW`, and `FOLLOW` campaigns across organized squads (`Fleet & Squads`) using context-aware AI comments generated directly from each post's caption/story — or your own custom comment pools.
-- **Automatic Cross-Posting & AI Caption Rewriting (`Social Connector`):** Monitors your target Instagram page automatically, pulls new Reels/Posts, rewrites titles, hooks, hashtags, and length-compliant descriptions automatically using your **AI Engine** for **YouTube Shorts, TikTok, Facebook Reels, and X**, and auto-publishes directly to **YouTube Shorts** and **TikTok** while giving one-click formatted copy packs across all four platforms.
-- **Original-Quality Media & Comment Harvester (`Media Harvester`):** Inspect captions and top-level user comments cleanly, export first comments to CSV, save comments straight into reusable Comment Pool categories, or download full-quality MP4 Reels & carousel ZIPs.
-- **Smart Scheduler & Universal Target Switcher (`Smart Scheduler`):** Switch any target `@username` across the app in one click and run recurring interval or natural daily time-window automation hands-free.
+> **Ready-to-Run Desktop App (`AsherStudio.exe`):** Download the compiled Windows archive from **[GitHub Releases](https://github.com/Sheikh-Bilal65/Asher-Studio/releases/latest)** — extract it and double-click `AsherStudio.exe`. No coding, Python, or Node.js required.
 
 ---
 
-## Try Free First — License Plans (Up to 3 PCs per Key)
+## Why I Built This (And Why Bot Farms Fail Creators)
 
-Start exploring **Free Preview Mode** immediately after opening `AsherStudio.exe`:
+I originally built **Asher Studio** for my own personal content workflow — and after seeing how well it works for real growth, I decided to share it with other **new and established content creators** at an affordable price.
 
-| Tier | IG Accounts | Devices Allowed | Included Features |
-|---|---|---|---|
-| **Free Preview** | Up to **2** | Any PC | **5 campaigns** (up to 2 accounts/campaign), **5 AI previews**, **5 Harvester inspects** |
-| **Starter** | Up to **3** | Up to **3 PCs** | Unlimited campaigns, Smart Scheduler, Media Harvester downloads, AI Comments |
-| **Pro Studio** | Up to **15** | Up to **3 PCs** | All Starter tools + Bulk Import + Squads + **Auto Cross-Posting (`Social Connector`)** |
-| **Agency** | Up to **500** | Up to **3 PCs** | Full multi-brand fleet scale + unlimited cross-platform workflows & copy packs |
+Most creators trying to get an initial boost get burned by expensive cloud **SMM panels and public IG bot farms**:
+- **Overpriced & high risk:** You pay steep fees for automated blasts from shared datacenter IPs that look robotic and put your main creator page at risk of flags, shadowbans, or bans.
+- **Unauthentic accounts:** Random bot-farm profiles look obviously fake, hurt your brand credibility, and add zero real-sounding comments or meaningful engagement signals.
+- **Easy to get scammed:** Paying strangers online for "viral boosts" rarely delivers consistent, safe results.
 
----
+**Asher Studio flips the model and puts you in full control on your own PC:**
+- **Use Your Own Authentic Supporter Accounts (Zero Middleman Scams):** Manage your own realistic, well-maintained secondary/supporter Instagram profiles locally with isolated browser fingerprints and your own network IP — or **contact me** if you want help getting clean, ready-to-use accounts set up for your workflow.
+- **Small, Safe Algorithm Nudge (Not Spam Blasts):** Designed to deliver a subtle, natural early-engagement push — realistic Reel/Post viewing durations, staggered delays, randomized warm-up feed browsing, and story-matched AI comments — giving your posts the clean initial momentum the algorithm looks for while keeping your accounts healthy.
+- **All-in-One Multi-Platform Command Center + Auto Cross-Posting (`Social Connector`):** Automatically detect new Instagram Reels/Posts, cross-post directly to **YouTube Shorts & TikTok**, and generate **AI-tailored titles, descriptions, hooks, character caps, and hashtags** for **YouTube Shorts, TikTok, Facebook Reels, and X** from one app.
 
-## How to Buy & Activate Your License Key
-
-1. Launch **`AsherStudio.exe`** and open **Subscription & License** (in the top bar or bottom of the left sidebar).
-2. Click **Copy ID** next to your **Hardware Machine ID** (`MCH-XXXX-XXXX-XXXX`).
-3. **Contact me first to buy & generate your key** (send your **Machine ID** and chosen plan — `Starter`, `Pro Studio`, or `Agency`):
-   - **Email:** [`bilalahmadallbd@gmail.com`](mailto:bilalahmadallbd@gmail.com)
-   - **Buy Me a Coffee (inside the app under `Architecture` -> `Fuel Development`):** [`https://buymeacoffee.com/bilalsheikh`](https://buymeacoffee.com/bilalsheikh) *(include your email & Machine ID in your note, or email your Machine ID right after supporting so I can reply with your signed `ASHER1.*` key).*
-4. Paste your **`ASHER1.*`** key into **Subscription & License -> Activate Key**.
-5. **Multi-Device Support (Up to 3 PCs):** One license covers **up to 3 hardware computers** — whenever you install on a 2nd or 3rd PC, copy that PC's Machine ID and email me to add it onto your key.
+*Your support (licensing or Buy Me a Coffee) directly funds more advanced tools and upgraded creator editions I'll be sharing soon.*
 
 ---
 
-## Complete Step-by-Step Setup Guide
+## Affordable Pricing (Starts at $10 — Up to 3 PCs per Key)
 
-### 1. Download & Launch (Windows Binary)
-1. Open **[Releases](https://github.com/Sheikh-Bilal65/Asher-Studio/releases/latest)** and download **`AsherStudio-Windows-Portable.zip`**.
-2. Right-click **`AsherStudio-Windows-Portable.zip`** -> **Extract All...** to a permanent folder (e.g., `C:\AsherStudio\`). *(Important: extract the `.zip` first — never launch from inside the zipped preview.)*
-3. Double-click **`AsherStudio.exe`**.
-   - If Windows SmartScreen asks for confirmation on a newly compiled indie app, click **More info -> Run anyway**.
-   - It opens directly in its own native desktop window — no terminal or local port setup needed.
+Try everything risk-free first in **Free Preview Mode**, then unlock full automation & cross-posting:
 
-### 2. Create & Enter Your Google Gemini API Key (Required for AI Captions & Story Comments)
-To keep your AI usage private and under your own control, **AI Story Comments** and **AI Cross-Platform Caption Adaptation** require an API key from **Google AI Studio** (free/standard Gemini tier works):
-1. Go to **[Google AI Studio (`aistudio.google.com/apikey`)](https://aistudio.google.com/apikey)** and sign in with your Google account.
-2. Click **Create API key** and copy your key (`AIza...`).
-3. In Asher Studio, open **AI Model Config** in the left sidebar, select **Gemini** *(or **OpenAI** if you prefer GPT)*, paste your key, and click **Save**.
-4. Once saved, you can preview AI Story Comments in campaigns and let **Social Connector** rewrite titles, descriptions, and hashtags automatically for YouTube Shorts, TikTok, Facebook Reels, and X.
+| Plan | Accounts & Devices | Monthly (`30d`) | Annual (`365d` — Save 25%) | What You Get |
+|---|---|---|---|---|
+| **Free Preview** | Up to **2** IG accts • Any PC | **Free** | **Free** | **5 campaigns** (up to 2 accts/run), **5 AI previews**, **5 Harvester inspects** |
+| **Starter** | **3** IG accts • **3 PCs** | **$10 / mo** *(2 coffees)* | **$90 / yr** | Unlimited campaigns, **Smart Scheduler**, AI Comments, Full Media Harvester Downloads |
+| **Pro Studio** *(Best Value)* | **15** IG accts • **3 PCs** | **$25 / mo** *(5 coffees)* | **$225 / yr** | Everything in Starter + **Auto Cross-Posting (`YouTube Shorts` & `TikTok` + `FB/X` AI copy)** + Bulk Import + Squads |
+| **Agency** | **500** IG accts • **3 PCs** | **$60 / mo** *(12 coffees)* | **$540 / yr** | Full multi-brand agency scale across all workflows |
 
-### 3. Add & Log In at Least 1 Instagram Account
-1. Open **Fleet & Squads** -> click **Add Account** (Free Preview supports up to **2 accounts**).
-2. Click the account's browser/session login action to sign into Instagram once inside the isolated Chromium window.
-   - *Why this matters:* Instagram now redirects unauthenticated profile checks to a login wall, so having **at least 1 logged-in IG account** lets **Fetch Latest** and **Social Connector** pull live profile uploads reliably.
-
-### 4. Choose Your Target Profile & Launch
-1. Click the Target Profile switcher at the top -> enter any creator `@username` (or paste a direct Reel/Post URL) -> click **Fetch Latest**.
-2. In **Command Center** or **New Campaign**, choose your action (`ALL_IN_ONE`, `LIKE`, `COMMENT`, `SAVE_AND_REPOST`, or `VIEW`) and launch cleanly.
-
-### 5. Automate Growth & Cross-Post Everywhere
-- **Media Harvester:** Paste any Reel/Post URL -> **Inspect** details, harvest top-level comments into CSV or into **Comment Library**, or download original-resolution video/carousels *(License Key)*.
-- **Smart Scheduler:** Automate natural-window or interval engagement cycles continuously *(License Key)*.
-- **Social Connector (Auto Cross-Posting):** Add your **YouTube** OAuth / **TikTok** session, make sure your **Gemini API key** is active so captions rewrite automatically for each platform, set the Instagram source `@username`, and toggle live auto-sync *(Pro Studio / Agency License Key)*.
+> **One license works on up to 3 of your PCs** (home desktop, studio PC, laptop) — never pay extra for your backup machine.
 
 ---
 
-## Troubleshooting & Contact ("Stuck? Reach Out")
+## 100% Free AI Engine Setup (No Paid API Needed)
 
-- **`Fetch Latest` didn't pull a post?** Make sure at least 1 account in **Fleet & Squads** has a live logged-in session, or paste any direct Reel/Post URL (`instagram.com/reel/...`).
-- **AI comments or cross-platform rewriting disabled?** Verify your Google Gemini API key is saved under **AI Model Config** in the sidebar.
-- **Need help, setup support, or a license key?**
-  - **Email:** [`bilalahmadallbd@gmail.com`](mailto:bilalahmadallbd@gmail.com)
-  - **Buy Me a Coffee (`Architecture -> Fuel Development` in app):** [`https://buymeacoffee.com/bilalsheikh`](https://buymeacoffee.com/bilalsheikh)
-  - **Instagram:** [`@sheikhh.bilal`](https://www.instagram.com/sheikhh.bilal/)
-  - **GitHub:** [`@Sheikh-Bilal65`](https://github.com/Sheikh-Bilal65)
+You do **not** need a paid ChatGPT or paid AI subscription. Asher Studio runs smoothly on Google's **Free Tier Gemini API key**:
+
+1. Click here to open Google AI Studio: **[Create Your FREE Google Gemini API Key ->](https://aistudio.google.com/apikey)**
+2. Sign in with any Google account -> click **Create API key** -> copy your key (`AIza...`).
+3. Open **Asher Studio** -> click **AI Model Config** in the left sidebar -> select **Gemini**, paste your key, and click **Save**.
+
+Once added, AI automatically reads your post context to write natural story comments and adapts your captions, titles, and hashtags for YouTube Shorts, TikTok, Facebook Reels, and X. *(OpenAI is also supported optionally if you prefer.)*
+
+---
+
+## How to Download, Use & Unlock a License Key
+
+### Step 1 — Download & Launch (`AsherStudio.exe`)
+1. Download **`AsherStudio-Windows-Portable.zip`** from **[GitHub Releases](https://github.com/Sheikh-Bilal65/Asher-Studio/releases/latest)**.
+2. Right-click the `.zip` -> **Extract All...** into a folder on your PC (do not run directly from inside the zip preview).
+3. Double-click **`AsherStudio.exe`**. *(If Windows SmartScreen shows a prompt on an indie binary, click **More info -> Run anyway**.)*
+
+### Step 2 — Log In an Account, Pick Any Target & Start
+1. Go to **Fleet & Squads** -> **Add Account** (Free Preview allows up to **2 accounts**) and sign into Instagram inside its isolated browser session so **Fetch Latest** and engagement run cleanly.
+2. Add your **Free Gemini API Key** in **AI Model Config** ([Get key free](https://aistudio.google.com/apikey)).
+3. Click the Target Profile switcher -> enter any creator `@username` (or direct Reel/Post URL) -> click **Fetch Latest** -> dispatch campaigns or open **Media Harvester** / **Smart Scheduler** / **Social Connector**.
+
+### Step 3 — Buy & Activate Your Key (`$10/mo` Starter & Up)
+1. Open **Subscription & License** in the app and click **Copy ID** (`MCH-XXXX-XXXX-XXXX`).
+2. **Email me first** at **[`bilalahmadallbd@gmail.com`](mailto:bilalahmadallbd@gmail.com)** with your **Machine ID** and chosen plan (`Starter $10`, `Pro Studio $25`, or `Agency $60` — monthly or annual) — **OR** support directly via **Buy Me a Coffee** (**Architecture -> Fuel Development** inside the app):
+   - **[Buy Me a Coffee (`bilalsheikh`) ->](https://buymeacoffee.com/bilalsheikh)** *(e.g. 2 coffees = Starter $10 • 5 coffees = Pro $25 • 12 coffees = Agency $60; include your email & Machine ID in your note or email me right after)*.
+3. Paste your signed **`ASHER1.*`** key under **Subscription & License -> Activate Key**.
+
+---
+
+## Need Accounts, Setup Help, or Future Editions?
+
+Reach out anytime if you get stuck, want custom guidance, want help getting clean accounts, or want early access to upcoming advanced features:
+
+- **Email:** [`bilalahmadallbd@gmail.com`](mailto:bilalahmadallbd@gmail.com)
+- **Buy Me a Coffee (`Architecture -> Fuel Development` in app):** [`https://buymeacoffee.com/bilalsheikh`](https://buymeacoffee.com/bilalsheikh)
+- **Instagram:** [`@sheikhh.bilal`](https://www.instagram.com/sheikhh.bilal/)
+- **GitHub:** [`@Sheikh-Bilal65`](https://github.com/Sheikh-Bilal65)
