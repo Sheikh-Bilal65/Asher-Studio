@@ -22,16 +22,16 @@ Most creators trying to get an initial boost get burned by expensive cloud **SMM
 
 ---
 
-## Affordable Pricing (Starts at $10 — Up to 3 PCs per Key)
+## Affordable Pricing (Starts at $5 — Up to 3 PCs per Key)
 
 Try everything risk-free first in **Free Preview Mode**, then unlock full automation & cross-posting:
 
-| Plan | Accounts & Devices | Monthly (`30d`) | Annual (`365d` — Save 25%) | What You Get |
+| Plan | Accounts & Devices | Monthly (`30d`) | Annual (`365d`) | What You Get |
 |---|---|---|---|---|
 | **Free Preview** | Up to **2** IG accts • Any PC | **Free** | **Free** | **5 campaigns** (up to 2 accts/run), **5 AI previews**, **5 Harvester inspects** |
-| **Starter** | **3** IG accts • **3 PCs** | **$10 / mo** *(2 coffees)* | **$90 / yr** | Unlimited campaigns, **Smart Scheduler**, AI Comments, Full Media Harvester Downloads |
-| **Pro Studio** *(Best Value)* | **15** IG accts • **3 PCs** | **$25 / mo** *(5 coffees)* | **$225 / yr** | Everything in Starter + **Auto Cross-Posting (`YouTube Shorts` & `TikTok` + `FB/X` AI copy)** + Bulk Import + Squads |
-| **Agency** | **500** IG accts • **3 PCs** | **$60 / mo** *(12 coffees)* | **$540 / yr** | Full multi-brand agency scale across all workflows |
+| **Starter** | **3** IG accts • **3 PCs** | **$5 / mo** *(1 coffee)* | **$40 / yr** | Unlimited campaigns, **Smart Scheduler**, AI Comments, Full Media Harvester Downloads |
+| **Pro Studio** *(Best Value)* | **15** IG accts • **3 PCs** | **$15 / mo** *(3 coffees)* | **$125 / yr** | Everything in Starter + **Auto Cross-Posting (`YouTube Shorts` & `TikTok` + `FB/X` AI copy)** + Bulk Import + Squads |
+| **Agency** | **500** IG accts • **3 PCs** | **$40 / mo** *(8 coffees)* | **$500 / yr** | Full multi-brand agency scale across all workflows |
 
 > **One license works on up to 3 of your PCs** (home desktop, studio PC, laptop) — never pay extra for your backup machine.
 
@@ -61,10 +61,10 @@ Once added, AI automatically reads your post context to write natural story comm
 2. Add your **Free Gemini API Key** in **AI Model Config** ([Get key free](https://aistudio.google.com/apikey)).
 3. Click the Target Profile switcher -> enter any creator `@username` (or direct Reel/Post URL) -> click **Fetch Latest** -> dispatch campaigns or open **Media Harvester** / **Smart Scheduler** / **Social Connector**.
 
-### Step 3 — Buy & Activate Your Key (`$10/mo` Starter & Up)
+### Step 3 — Buy & Activate Your Key (`$5/mo` Starter & Up)
 1. Open **Subscription & License** in the app and click **Copy ID** (`MCH-XXXX-XXXX-XXXX`).
-2. **Email me first** at **[`bilalahmadallbd@gmail.com`](mailto:bilalahmadallbd@gmail.com)** with your **Machine ID** and chosen plan (`Starter $10`, `Pro Studio $25`, or `Agency $60` — monthly or annual) — **OR** support directly via **Buy Me a Coffee** (**Architecture -> Fuel Development** inside the app):
-   - **[Buy Me a Coffee (`bilalsheikh`) ->](https://buymeacoffee.com/bilalsheikh)** *(e.g. 2 coffees = Starter $10 • 5 coffees = Pro $25 • 12 coffees = Agency $60; include your email & Machine ID in your note or email me right after)*.
+2. **Email me first** at **[`bilalahmadallbd@gmail.com`](mailto:bilalahmadallbd@gmail.com)** with your **Machine ID** and chosen plan (`Starter $5`, `Pro Studio $15`, or `Agency $40` — monthly or annual) — **OR** support directly via **Buy Me a Coffee** (**Architecture -> Fuel Development** inside the app):
+   - **[Buy Me a Coffee (`bilalsheikh`) ->](https://buymeacoffee.com/bilalsheikh)** *(e.g. 1 coffee = Starter $5 • 3 coffees = Pro $15 • 8 coffees = Agency $40; include your email & Machine ID in your note or email me right after)*.
 3. Paste your signed **`ASHER1.*`** key under **Subscription & License -> Activate Key**.
 
 ---
